@@ -1,0 +1,6 @@
+# Private artifacts — never commit these
+backups/
+shots/
+*.log
+*.local
+recovery-*.json
