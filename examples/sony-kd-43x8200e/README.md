@@ -94,5 +94,4 @@ tools\venv\Scripts\python.exe -I tools\adb-closed.py <tv ip>
 ```
 
 Only the tool saying "closed" counts. Port 5555 is plaintext; `docs/DOS-AND-DONTS.md` requires it to be
-closed when the job ends. The full step-by-step restore plan for this set is in `RESTORE-TO-STOCK.md`
-at the workspace root, outside this repo.
+closed when the job ends.
