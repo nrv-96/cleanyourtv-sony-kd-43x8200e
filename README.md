@@ -18,7 +18,7 @@ A tested debloat list and launcher setup for the Sony BRAVIA **KD-43X8200E** (AP
 | [`examples/sony-kd-43x8200e/`](examples/sony-kd-43x8200e/) | the tested list (`debloat.txt`), `tv.json`, per-unit notes and `config.json` (dock, app library, Live TV, hidden tiles) |
 | [`docs/SETUP-SUMMARY.md`](docs/SETUP-SUMMARY.md) | the end-to-end process: prerequisites, phases, commands, checks, undo |
 | [`docs/PR-STEPS.md`](docs/PR-STEPS.md) | how the list was prepared for an upstream PR |
-| [`docs/PHONE-APP-ISSUE.md`](docs/PHONE-APP-ISSUE.md) | issue body for the community phone app (`udhaykumarbala/cleanyourtv-app`) |
+| [`docs/PHONE-APP-ISSUE.md`](docs/PHONE-APP-ISSUE.md) | issue body for the community phone app — [posted as #18548](https://github.com/udhaykumarbala/cleanyourtv-app/issues/18548) |
 | [`docs/system-packages.txt`](docs/system-packages.txt) | the 176 system packages read from the TV |
 
 ## What was changed
